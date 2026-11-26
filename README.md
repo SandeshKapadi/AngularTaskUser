@@ -5,6 +5,7 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 ## Development server
 
 To start a local development server, run:
+Bolt link for live site: https://sandeshkapadi-angula-41dz.bolt.host
 
 ```bash
 ng serve
