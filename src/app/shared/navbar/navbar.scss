@@ -1,0 +1,101 @@
+.navbar {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  padding: 0 32px;
+  border-bottom: 1px solid #e8edf5;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #172033;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #5b4cf0;
+  color: white;
+}
+
+.navbar nav {
+  display: flex;
+  align-self: stretch;
+  gap: 28px;
+}
+
+.navbar nav a {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  color: #788199;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar nav a.active {
+  border-bottom-color: #5b4cf0;
+  color: #5b4cf0;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.user-avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeecff;
+  color: #5b4cf0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.account-copy {
+  display: grid;
+  line-height: 1.25;
+}
+
+.account-copy strong {
+  max-width: 190px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12px;
+}
+
+.account-copy span {
+  color: #969dad;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.account button {
+  height: 36px;
+  margin-left: 8px;
+  border: 1px solid #dfe4ed;
+  border-radius: 8px;
+  background: white;
+  color: #596176;
+  cursor: pointer;
+}
+
+.account button:hover {
+  border-color: #c5cbd8;
+  background: #fafbfc;
+}

@@ -1,0 +1,40 @@
+<main class="page-shell">
+  <section class="summary-card">
+    <div class="summary-heading">
+      <div>
+        <p class="eyebrow">Administration</p>
+        <h1>Member visit summary</h1>
+      </div>
+      <span class="member-count">{{ summaries.length }} member(s)</span>
+    </div>
+
+    @if (summaries.length) {
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Visit count</th>
+              <th>Last visited</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (summary of summaries; track summary.username) {
+              <tr>
+                <td><span class="avatar">{{ summary.username.charAt(0).toUpperCase() }}</span>{{ summary.username }}</td>
+                <td><span class="count-badge">{{ summary.count }}</span></td>
+                <td>{{ formatTime(summary.visitedAt) }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    } @else {
+      <div class="empty-state">
+        <span>◷</span>
+        <h2>No member visits yet</h2>
+        <p>Visits will appear after a member opens the Home page.</p>
+      </div>
+    }
+  </section>
+</main>
